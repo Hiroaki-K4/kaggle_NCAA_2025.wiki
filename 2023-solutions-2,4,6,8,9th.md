@@ -1,4 +1,4 @@
-# 2nd(score: 0.17522)
+# [2nd](https://www.kaggle.com/competitions/march-machine-learning-mania-2023/discussion/401578)(score: 0.17522)
 
 ## Data
 Author used only non-conference data. The model originally overestimated teams like South Dakota State because they dominated in a weak conference (Summit Conference).
