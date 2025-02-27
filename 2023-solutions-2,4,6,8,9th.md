@@ -18,3 +18,7 @@ Author built 4 models.
 - Home win model(Men&Woman)
 
 He used regression model to predict home win probability on the predicted home point differentials.
+
+<br></br>
+
+# [4th](https://www.kaggle.com/competitions/march-machine-learning-mania-2023/discussion/401588)(score: 0.17557)
