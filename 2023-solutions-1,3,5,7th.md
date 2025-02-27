@@ -28,4 +28,4 @@
   - [Notebook](https://www.kaggle.com/code/mbund1237/marchmadness/notebook)
 - 7th
   - [Discussion](https://www.kaggle.com/competitions/march-machine-learning-mania-2023/discussion/400116)
-  - [Notebook](N/A)
+  - ~~Notebook~~
