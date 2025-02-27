@@ -17,7 +17,8 @@ Author built 4 models.
 - Point differential model(Men&Woman)
 - Home win model(Men&Woman)
 
-He used regression model to predict home win probability on the predicted home point differentials.
+He used regression model([Generalized additive model](https://en.wikipedia.org/wiki/Generalized_additive_model#:~:text=In%20statistics%2C%20a%20generalized%20additive,inference%20about%20these%20smooth%20functions.)
+) to predict home win probability on the predicted home point differentials.
 
 <br></br>
 
