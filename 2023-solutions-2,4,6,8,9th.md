@@ -1,0 +1,20 @@
+# 2nd(score: 0.17522)
+
+## Data
+Author used only non-conference data. The model originally overestimated teams like South Dakota State because they dominated in a weak conference (Summit Conference).
+
+## Primary features
+- Each team's in-conference point differential to control for how good the team is within their conference
+- Home court indicator(home->1, away-> -1, neutral->make home and away, calculate average)
+- The season (as a factor), as many conferences have gone up and down over the years
+- Conference labels (and interaction between season and conference).
+- Time-aware feature engineering
+  - Derived rolling 2-week averages, medians, maxes, mins, and standard deviations of each Massey ranking (for men)
+  - Derived rolling averages, medians, maxes, mins, and standard deviations for box score statistics, going back 6 months (effectively all season), 3 months, 1 month, and 2 weeks.
+
+## Model
+Author built 4 models.
+- Point differential model(Men&Woman)
+- Home win model(Men&Woman)
+
+He used regression model to predict home win probability on the predicted home point differentials.
