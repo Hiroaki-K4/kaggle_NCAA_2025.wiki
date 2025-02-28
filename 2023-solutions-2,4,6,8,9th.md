@@ -1,4 +1,10 @@
-# [2nd](https://www.kaggle.com/competitions/march-machine-learning-mania-2023/discussion/401578)(score: 0.17522)
+# [2nd](https://www.kaggle.com/competitions/march-machine-learning-mania-2023/discussion/401578)
+Code(R)
+  - [Prep men's and women's data](https://www.kaggle.com/code/matthiask/01-prep-march-mania-2023-data-round-1)
+  - [Feature engineering](https://www.kaggle.com/code/matthiask/02-march-mania-2023-feature-engineering)
+  - [Modeling](https://www.kaggle.com/code/matthiask/03-march-mania-2023-modeling)
+  - [Smoothing predictions](https://www.kaggle.com/code/matthiask/04-march-mania-2023-smooth-predictions)
+  - [Model evaluation technique](https://www.kaggle.com/code/matthiask/05-march-mania-2023-submission-evaluation)
 
 ## Data
 Author used only non-conference data. The model originally overestimated teams like South Dakota State because they dominated in a weak conference (Summit Conference).
@@ -21,7 +27,9 @@ He used regression model([Generalized additive model](https://en.wikipedia.org/w
 
 <br></br>
 
-# [4th](https://www.kaggle.com/competitions/march-machine-learning-mania-2023/discussion/401588)(score: 0.17557)
+# [4th](https://www.kaggle.com/competitions/march-machine-learning-mania-2023/discussion/401588)
+Code(Python)
+- https://github.com/NickHilton/March-Madness
 
 Author calculated ELO ratings and used some features for adjusting ratings. Parameters of ELO ratings are as follows.
 - k: How fast the ELO ratings update
@@ -40,6 +48,8 @@ He used normal distribution for men, and he used logistic Function for women.
 <br></br>
 
 # [6th](https://www.kaggle.com/competitions/march-machine-learning-mania-2023/discussion/400709)
+Code(R)
+- https://www.kaggle.com/code/djscott1909/march-madness-2023-ds
 
 ## Main statistics
 - ELO rating
@@ -54,7 +64,9 @@ Author used stepwise regression model for prediction. Stepwise regression can au
 <br></br>
 
 # [8th](https://www.kaggle.com/competitions/march-machine-learning-mania-2023/discussion/400834)
-Code is [here](https://www.kaggle.com/code/pwh70411/8th-place-solution).
+Code(Python)
+- https://www.kaggle.com/code/pwh70411/8th-place-solution
+
 ## Model
 Author used an an ensemble of 4 models(LGBM, Logistic Regression, CatBoost, XGBoost).
 
@@ -65,6 +77,9 @@ He used following features.
 <br></br>
 
 # [9th](https://www.kaggle.com/competitions/march-machine-learning-mania-2023/discussion/400151)
+Code
+- None
+
 ## Women
 ### Model
 Logistic regression
