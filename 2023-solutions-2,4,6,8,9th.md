@@ -23,3 +23,35 @@ He used regression model([Generalized additive model](https://en.wikipedia.org/w
 <br></br>
 
 # [4th](https://www.kaggle.com/competitions/march-machine-learning-mania-2023/discussion/401588)(score: 0.17557)
+
+Author calculated ELO ratings and used some features for adjusting ratings. Parameters of ELO ratings are as follows.
+- k: How fast the ELO ratings update
+- seed: The seed difference to adjust
+- link: The response function to turn a rating diff into a probability
+- fgp: Field Goal Percentage difference
+- fgp3: Field Goal 3pt Percentage difference
+- reb: Rebounding Average difference
+
+## Example
+Take a snapshot of chatGPT. https://chatgpt.com/c/67c0f214-3280-8009-9d2e-7e2a5f8e19d8
+
+## Conversion from ELO ratings to probability
+He used normal distribution for men, and he used logistic Function for women.
+
+<br></br>
+
+# [6th](https://www.kaggle.com/competitions/march-machine-learning-mania-2023/discussion/400709)
+
+## Main statistics
+- ELO rating
+- Win percentage
+- Points for and against
+- Strength of Schedule
+- Quadrant 1 wins
+
+## Stepwise regression
+Author used stepwise regression model for prediction. Stepwise regression can automatically select the most important variables for the model. This can save time and effort for the data scientist or analyst, who does not have to manually select the variables for the model.
+
+<br></br>
+
+[8th](https://www.kaggle.com/competitions/march-machine-learning-mania-2023/discussion/400834)
