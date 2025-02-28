@@ -12,8 +12,7 @@ Author used only non-conference data. The model originally overestimated teams l
   - Derived rolling 2-week averages, medians, maxes, mins, and standard deviations of each Massey ranking (for men)
   - Derived rolling averages, medians, maxes, mins, and standard deviations for box score statistics, going back 6 months (effectively all season), 3 months, 1 month, and 2 weeks.
 
-## Model
-Author built 4 models.
+## 
 - Point differential model(Men&Woman)
 - Home win model(Men&Woman)
 
@@ -55,3 +54,10 @@ Author used stepwise regression model for prediction. Stepwise regression can au
 <br></br>
 
 # [8th](https://www.kaggle.com/competitions/march-machine-learning-mania-2023/discussion/400834)
+Code is [here](https://www.kaggle.com/code/pwh70411/8th-place-solution).
+## Model
+Author used an an ensemble of 4 models(LGBM, Logistic Regression, CatBoost, XGBoost).
+
+## Features
+He used following features.  
+['T1_FGMmean','T1_FGAmean','T1_FGM3mean','T1_FGA3mean','T1_ORmean','T1_Astmean','T1_TOmean','T1_Stlmean','T1_PFmean','T1_opponent_FGMmean','T1_opponent_FGAmean','T1_opponent_FGM3mean','T1_opponent_FGA3mean','T1_opponent_ORmean','T1_opponent_Astmean','T1_opponent_TOmean','T1_opponent_Stlmean','T1_opponent_Blkmean','T1_PointDiffmean','T2_FGMmean','T2_FGAmean','T2_FGM3mean','T2_FGA3mean','T2_ORmean','T2_Astmean','T2_TOmean','T2_Stlmean','T2_PFmean','T2_opponent_FGMmean','T2_opponent_FGAmean','T2_opponent_FGM3mean','T2_opponent_FGA3mean','T2_opponent_ORmean','T2_opponent_Astmean','T2_opponent_TOmean','T2_opponent_Stlmean','T2_opponent_Blkmean','T2_PointDiffmean','T1_POSmean','T1_opponent_POSmean','T1_PPPmean','T1_opponent_PPPmean','T1_PPPMarg','T2_POSmean','T2_opponent_POSmean','T2_PPPmean','T2_opponent_PPPmean','T2_PPPMarg','T1_seed','T2_seed','T1_win_ratio_14d','T2_win_ratio_14d','Seed_diff','T1_quality','T2_quality']
