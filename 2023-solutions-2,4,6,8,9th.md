@@ -65,3 +65,27 @@ He used following features.
 <br></br>
 
 # [9th](https://www.kaggle.com/competitions/march-machine-learning-mania-2023/discussion/400151)
+## Women
+### Model
+Logistic regression
+
+### Feature used
+Aggregates (Min/Max/Mean/Median) of key metrics like Point Difference and Total Points.
+
+## Men
+### Model
+XGBoost
+
+### Feature used
+- External rankings (Sagarin, Pomeroy, Moore, 538 ratings).
+- Ranking changes throughout the season.
+- Win rates & point differentials (home/away).
+- Aggregated team box scores.
+
+## Post-processing techniques
+- Different forms of scaling (didn’t work).
+- Added a "Risk Appetite" feature based on:
+  - Head-to-head matchups
+  - Seed differences (higher-ranked teams vs. lower-ranked teams)
+- Ensembling with a Logistic Regression model (worked the best):
+  - This helped generate better-balanced predictions, neither too extreme nor too conservative.
