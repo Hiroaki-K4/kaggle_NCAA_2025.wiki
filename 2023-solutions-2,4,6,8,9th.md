@@ -40,7 +40,8 @@ Author calculated ELO ratings and used some features for adjusting ratings. Para
 - reb: Rebounding Average difference
 
 ## Example
-Take a snapshot of chatGPT. https://chatgpt.com/c/67c0f214-3280-8009-9d2e-7e2a5f8e19d8
+
+<img width="326" alt="image" src="https://github.com/user-attachments/assets/dfcce38a-74a6-42cc-97db-9a6d20f5a248" />
 
 ## Conversion from ELO ratings to probability
 He used normal distribution for men, and he used logistic Function for women.
