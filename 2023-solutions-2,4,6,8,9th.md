@@ -41,7 +41,7 @@ Author calculated ELO ratings and used some features for adjusting ratings. Para
 
 ## Example
 
-<img width="326" alt="image" src="https://github.com/user-attachments/assets/dfcce38a-74a6-42cc-97db-9a6d20f5a248" />
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/dfcce38a-74a6-42cc-97db-9a6d20f5a248" />
 
 ## Conversion from ELO ratings to probability
 He used normal distribution for men, and he used logistic Function for women.
@@ -56,8 +56,13 @@ Code(R)
 - ELO rating
 - Win percentage
 - Points for and against
+  - Points For: The total points a team scores in games
+  - Points Against: The total points a team concedes (opponent's points)
 - Strength of Schedule
-- Quadrant 1 wins
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/ac902032-6375-46ac-96b5-f14020023f83" />
+
+- Quadrant 1 wins  
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/2a72a446-2a8d-49d0-8c68-8300e346f55e" />
 
 ## Stepwise regression
 Author used stepwise regression model for prediction. Stepwise regression can automatically select the most important variables for the model. This can save time and effort for the data scientist or analyst, who does not have to manually select the variables for the model.
