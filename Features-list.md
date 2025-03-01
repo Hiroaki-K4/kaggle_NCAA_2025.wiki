@@ -16,6 +16,5 @@ I'd like to try these features to improve accuracy.
 
 - Quadrant 1 wins  
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/2a72a446-2a8d-49d0-8c68-8300e346f55e" />
-- External rankings (Sagarin, Pomeroy, Moore, 538 ratings)
-  - Massey ordinals combines above rankings?
 
+- External rankings (Sagarin, Pomeroy, Moore, 538 ratings)
