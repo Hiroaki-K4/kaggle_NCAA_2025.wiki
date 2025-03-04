@@ -18,3 +18,4 @@ I'd like to try these features to improve accuracy.
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/2a72a446-2a8d-49d0-8c68-8300e346f55e" />
 
 - External rankings (Sagarin, Pomeroy, Moore, 538 ratings)
+- Is extracting train data by year meaninguful? For example, we use only 2020~2024 season data for training to predict 2025 result.
