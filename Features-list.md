@@ -19,3 +19,5 @@ I'd like to try these features to improve accuracy.
 
 - External rankings (Sagarin, Pomeroy, Moore, 538 ratings)
 - Is extracting train data by year meaninguful? For example, we use only 2020~2024 season data for training to predict 2025 result.
+
+- SeedBenchmarkStage1.csv
