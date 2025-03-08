@@ -7,6 +7,7 @@ I'd like to try these features to improve accuracy.
 - Time-aware feature engineering
   - Derived rolling 2-week averages, medians, maxes, mins, and standard deviations of each Massey ranking
   - Derived rolling averages, medians, maxes, mins, and standard deviations for box score statistics, going back 6 months (effectively all season), 3 months, 1 month, and 2 weeks.
+  - Win ratio in 2 weeks
 - Points
   - Point Difference
   - Points For: The total points a team scores in games
