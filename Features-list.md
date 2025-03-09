@@ -2,6 +2,7 @@ Default features are [here](https://www.kaggle.com/competitions/march-machine-le
 
 I'd like to try these features to improve accuracy.
 - ELO rating
+  - I added elo rating to data, and training score is better, but evaluation score is worse. I guess that elo rating is based on conference results mainly. Therefore, when we evaluate tournament result only, evaluation score is worse.
 - Home court indicator(home->1, away-> -1, neutral->make home and away, calculate average)
 - Conference labels
 - Time-aware feature engineering
